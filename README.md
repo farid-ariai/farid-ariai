@@ -4,4 +4,4 @@ PhD researcher in Data Science at [The University of Queensland](https://www.uq.
 
 My research explores how quantisation, instruction tuning and retrieval-augmented generation influence the reliability and behaviour of language models.
 
-[Website](https://farid-ariai.github.io/) · [Publications](https://farid-ariai.github.io/publications/) · [ORCID](https://orcid.org/0009-0000-6617-0756) · [Email](mailto:f.ariai@uq.edu.au)
+[Website](https://farid-ariai.github.io/) · [Publications](https://scholar.google.com/citations?user=9MioSOUAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-6617-0756) · [Email](mailto:f.ariai@uq.edu.au)
